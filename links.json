@@ -1,35 +1,35 @@
 {
   "mirrors": [
-    "https://relevant-subscribers-qualifying-index.trycloudflare.com",
-    "https://largest-becomes-reload-indexed.trycloudflare.com",
-    "https://tail-grace-bolt-photos.trycloudflare.com",
-    "https://activists-old-operations-touch.trycloudflare.com",
-    "https://experienced-betting-logging-challenging.trycloudflare.com",
-    "https://behind-televisions-concert-icq.trycloudflare.com",
-    "https://r5dwjnpk6vzqj7m4w73yqdyhvq.srv.us",
-    "https://5ygfjcdnfamr3aktofy3m6a2f4.srv.us"
+    "https://steal-theology-burlington-loop.trycloudflare.com",
+    "https://fastest-communications-dependence-thumbzilla.trycloudflare.com",
+    "https://likelihood-opposite-generators-ips.trycloudflare.com",
+    "https://tabs-domain-burke-jason.trycloudflare.com",
+    "https://goal-clara-disabilities-priorities.trycloudflare.com",
+    "https://got-the-restore-locking.trycloudflare.com",
+    "https://5ygfjcdnfamr3aktofy3m6a2f4.srv.us",
+    "https://r5dwjnpk6vzqj7m4w73yqdyhvq.srv.us"
   ],
   "groups": [
     {
       "provider": "Cloudflare",
       "domain": "trycloudflare.com",
       "mirrors": [
-        "https://relevant-subscribers-qualifying-index.trycloudflare.com",
-        "https://largest-becomes-reload-indexed.trycloudflare.com",
-        "https://tail-grace-bolt-photos.trycloudflare.com",
-        "https://activists-old-operations-touch.trycloudflare.com",
-        "https://experienced-betting-logging-challenging.trycloudflare.com",
-        "https://behind-televisions-concert-icq.trycloudflare.com"
+        "https://steal-theology-burlington-loop.trycloudflare.com",
+        "https://fastest-communications-dependence-thumbzilla.trycloudflare.com",
+        "https://likelihood-opposite-generators-ips.trycloudflare.com",
+        "https://tabs-domain-burke-jason.trycloudflare.com",
+        "https://goal-clara-disabilities-priorities.trycloudflare.com",
+        "https://got-the-restore-locking.trycloudflare.com"
       ]
     },
     {
       "provider": "srv.us",
       "domain": "srv.us",
       "mirrors": [
-        "https://r5dwjnpk6vzqj7m4w73yqdyhvq.srv.us",
-        "https://5ygfjcdnfamr3aktofy3m6a2f4.srv.us"
+        "https://5ygfjcdnfamr3aktofy3m6a2f4.srv.us",
+        "https://r5dwjnpk6vzqj7m4w73yqdyhvq.srv.us"
       ]
     }
   ],
-  "updated": 1797000773385
+  "updated": 1797867396872
 }
