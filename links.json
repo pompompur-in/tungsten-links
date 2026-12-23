@@ -1,11 +1,11 @@
 {
   "mirrors": [
-    "https://institution-quizzes-ltd-function.trycloudflare.com",
-    "https://colony-nail-receivers-port.trycloudflare.com",
-    "https://port-rica-ultimately-directed.trycloudflare.com",
-    "https://iowa-killing-certification-forge.trycloudflare.com",
-    "https://moments-biological-holdings-consoles.trycloudflare.com",
-    "https://itunes-commissioner-border-okay.trycloudflare.com",
+    "https://enquiry-versions-kings-dock.trycloudflare.com",
+    "https://alive-balloon-insurance-permitted.trycloudflare.com",
+    "https://victoria-varied-stuart-sky.trycloudflare.com",
+    "https://indices-mold-watches-meditation.trycloudflare.com",
+    "https://oct-ago-legendary-door.trycloudflare.com",
+    "https://find-analog-sentences-mayor.trycloudflare.com",
     "https://5ygfjcdnfamr3aktofy3m6a2f4.srv.us",
     "https://r5dwjnpk6vzqj7m4w73yqdyhvq.srv.us"
   ],
@@ -14,12 +14,12 @@
       "provider": "Cloudflare",
       "domain": "trycloudflare.com",
       "mirrors": [
-        "https://institution-quizzes-ltd-function.trycloudflare.com",
-        "https://colony-nail-receivers-port.trycloudflare.com",
-        "https://port-rica-ultimately-directed.trycloudflare.com",
-        "https://iowa-killing-certification-forge.trycloudflare.com",
-        "https://moments-biological-holdings-consoles.trycloudflare.com",
-        "https://itunes-commissioner-border-okay.trycloudflare.com"
+        "https://enquiry-versions-kings-dock.trycloudflare.com",
+        "https://alive-balloon-insurance-permitted.trycloudflare.com",
+        "https://victoria-varied-stuart-sky.trycloudflare.com",
+        "https://indices-mold-watches-meditation.trycloudflare.com",
+        "https://oct-ago-legendary-door.trycloudflare.com",
+        "https://find-analog-sentences-mayor.trycloudflare.com"
       ]
     },
     {
@@ -31,5 +31,5 @@
       ]
     }
   ],
-  "updated": 1797906823611
+  "updated": 1798065274238
 }
